@@ -1,7 +1,7 @@
 import json
 import logging
 from bson import CodecOptions, ObjectId
-from pymongo import MongoClient
+from pymongo import MongoClient, ReturnDocument
 
 from datetime import datetime, timedelta, timezone
 from enum import Enum
@@ -739,3 +739,153 @@ class AnsariDB:
         except Exception as e:
             logger.warning(f"Error retrieving user ID for thread: {e}")
             return None
+
+    # --- Dawah Trainer: Training DB Methods ---
+
+    def seed_questions(self, json_path: str, collection: str = "questions") -> int:
+        """Upsert questions from a JSON file into MongoDB. Idempotent (keyed on _id)."""
+        with open(json_path) as f:
+            questions = json.load(f)
+        col = self.get_collection(collection)
+        for q in questions:
+            col.update_one({"_id": q["_id"]}, {"$set": q}, upsert=True)
+        return len(questions)
+
+    def seed_personas(
+        self,
+        json_path: str,
+        questions_collection: str = "questions",
+        collection: str = "personas",
+    ) -> int:
+        """Upsert personas from a JSON file into MongoDB. Validates that all question_ids exist."""
+        with open(json_path) as f:
+            personas = json.load(f)
+        questions_col = self.get_collection(questions_collection)
+        col = self.get_collection(collection)
+
+        for p in personas:
+            # Validate question_ids
+            for qid in p.get("question_ids", []):
+                if questions_col.find_one({"_id": qid}) is None:
+                    raise ValueError(f"Persona '{p['_id']}' references nonexistent question_id: {qid}")
+            col.update_one({"_id": p["_id"]}, {"$set": p}, upsert=True)
+        return len(personas)
+
+    def get_personas(self, collection: str = "personas") -> list[dict]:
+        """Return all personas for public/trainee use. Excludes sensitive evaluation fields."""
+        return list(
+            self.get_collection(collection).find(
+                {},
+                {"model_points_override": 0, "evaluation_adjustments": 0},
+            )
+        )
+
+    def get_persona_internal(self, persona_id: str, collection: str = "personas") -> Optional[dict]:
+        """Return a single persona by ID with ALL fields. For evaluator use only."""
+        return self.get_collection(collection).find_one({"_id": persona_id})
+
+    def get_persona(self, persona_id: str, collection: str = "personas") -> Optional[dict]:
+        """Return a single persona by ID for public/trainee use. Excludes sensitive evaluation fields."""
+        return self.get_collection(collection).find_one(
+            {"_id": persona_id},
+            {"model_points_override": 0, "evaluation_adjustments": 0},
+        )
+
+    def get_questions_for_persona(
+        self,
+        persona_id: str,
+        personas_collection: str = "personas",
+        questions_collection: str = "questions",
+    ) -> list[dict]:
+        """Return questions linked to a persona, excluding model_points."""
+        persona = self.get_collection(personas_collection).find_one({"_id": persona_id})
+        if not persona:
+            return []
+        question_ids = persona.get("question_ids", [])
+        if not question_ids:
+            return []
+        return list(
+            self.get_collection(questions_collection).find(
+                {"_id": {"$in": question_ids}},
+                {"model_points": 0},
+            )
+        )
+
+    def get_question(self, question_id: str, collection: str = "questions") -> Optional[dict]:
+        """Return a single question by ID, excluding model_points. For public/trainee use."""
+        return self.get_collection(collection).find_one(
+            {"_id": question_id},
+            {"model_points": 0},
+        )
+
+    def get_question_internal(self, question_id: str, collection: str = "questions") -> Optional[dict]:
+        """Return a single question by ID, INCLUDING model_points. For evaluator use only."""
+        return self.get_collection(collection).find_one({"_id": question_id})
+
+    def store_evaluation(
+        self,
+        user_id: str,
+        question_id: str,
+        persona_id: str,
+        result: dict,
+        xp_earned: int,
+        collection: str = "evaluations",
+    ) -> str:
+        """Store an evaluation result. Returns the inserted document ID."""
+        doc = {
+            "user_id": user_id,
+            "question_id": question_id,
+            "persona_id": persona_id,
+            "result": result,
+            "xp_earned": xp_earned,
+            "timestamp": datetime.now(timezone.utc),
+        }
+        inserted = self.get_collection(collection).insert_one(doc)
+        return str(inserted.inserted_id)
+
+    def update_user_xp(self, user_id: str, xp_delta: int, collection: str = "user_progress") -> dict:
+        """Atomically increment user XP. Creates record if it doesn't exist. Returns updated progress."""
+        result = self.get_collection(collection).find_one_and_update(
+            {"_id": user_id},
+            {"$inc": {"xp": xp_delta}},
+            upsert=True,
+            return_document=ReturnDocument.AFTER,
+        )
+        return {"xp": result["xp"]}
+
+    def get_user_progress(
+        self,
+        user_id: str,
+        evaluations_collection: str = "evaluations",
+        progress_collection: str = "user_progress",
+    ) -> dict:
+        """Return user's XP and evaluation count."""
+        progress = self.get_collection(progress_collection).find_one({"_id": user_id})
+        xp = progress["xp"] if progress else 0
+        evaluations_count = self.get_collection(evaluations_collection).count_documents({"user_id": user_id})
+        return {"xp": xp, "evaluations_count": evaluations_count}
+
+    def get_kalimat_cache(self, question_id: str, collection: str = "kalimat_cache") -> Optional[dict]:
+        """Return cached Kalimat results for a question, or None."""
+        return self.get_collection(collection).find_one({"_id": question_id})
+
+    def store_kalimat_cache(
+        self,
+        question_id: str,
+        quran_text: Optional[str] = None,
+        hadith_text: Optional[str] = None,
+        collection: str = "kalimat_cache",
+    ) -> None:
+        """Cache Kalimat results for a question. Only sets fields that are provided,
+        so a failed source doesn't overwrite a previously-cached good result and each
+        source can be retried independently until its own slot is filled."""
+        update = {"cached_at": datetime.now(timezone.utc)}
+        if quran_text is not None:
+            update["quran_text"] = quran_text
+        if hadith_text is not None:
+            update["hadith_text"] = hadith_text
+        self.get_collection(collection).update_one(
+            {"_id": question_id},
+            {"$set": update},
+            upsert=True,
+        )

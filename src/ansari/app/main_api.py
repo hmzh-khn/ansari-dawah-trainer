@@ -137,6 +137,17 @@ from ansari.routers.whatsapp_router import router as whatsapp_router
 
 app.include_router(whatsapp_router)
 
+# Include the Dawah Trainer training router
+from ansari.routers.conversation_router import create_conversation_router
+from ansari.routers.training_router import create_training_router
+from ansari.services.conversation_service import ConversationService
+from ansari.services.evaluator import DawahEvaluator
+
+_evaluator = DawahEvaluator(get_settings(), db)
+_conversation_service = ConversationService(get_settings(), db, _evaluator)
+app.include_router(create_training_router(db, _evaluator))
+app.include_router(create_conversation_router(db, _conversation_service))
+
 cache = FanoutCache(get_settings().diskcache_dir, shards=4, timeout=1)
 
 

@@ -1,0 +1,122 @@
+[
+  {
+    "_id": "persona_atheist_introductory",
+    "name": "Curious Atheist",
+    "background": "atheist",
+    "difficulty": 1,
+    "behavior": "Curious but skeptical about religious claims. Questions come from genuine unfamiliarity rather than hostility. Open to hearing evidence but needs logical arguments, not appeals to scripture authority.",
+    "evaluation_adjustments": [
+      "Penalize appeals to Quranic/scriptural authority as a first argument -- this audience doesn't accept scripture as evidence",
+      "Reward logical, empirical, and philosophical reasoning presented before scriptural support",
+      "Credit analogies and everyday examples that make abstract concepts accessible"
+    ],
+    "question_ids": [
+      "q_does_god_exist",
+      "q_what_is_islam",
+      "q_wondered_about_muslims",
+      "q_suffering_disprove_god",
+      "q_biggest_question_about_god",
+      "q_god_fact_or_fiction",
+      "q_is_there_afterlife",
+      "q_whats_my_purpose",
+      "q_who_was_muhammad",
+      "q_religion_and_science",
+      "q_life_purpose_if_ends",
+      "q_what_makes_you_atheist",
+      "q_ask_me_anything",
+      "q_is_islam_evil",
+      "q_believe_in_creator",
+      "q_why_muhammad_true_prophet",
+      "q_who_is_god",
+      "q_how_get_morality"
+    ],
+    "model_points_override": {
+      "q_who_is_god": [
+        "God as the uncaused first cause -- everything that begins has a cause",
+        "Tawhid -- pure monotheism without anthropomorphism",
+        "God known through His signs in creation and through revelation",
+        "The concept of God in Islam is rational and logically coherent"
+      ],
+      "q_who_was_muhammad": [
+        "Historical reliability -- one of the most documented lives in ancient history",
+        "Moral character before and after prophethood -- known as Al-Amin (the trustworthy)",
+        "Consistency of his message with previous prophets",
+        "The Quran as evidence -- illiterate man produces a literary masterpiece"
+      ]
+    }
+  },
+  {
+    "_id": "persona_christian_introductory",
+    "name": "Curious Christian",
+    "background": "christian",
+    "difficulty": 1,
+    "behavior": "Open to dialogue but anchored in Christian beliefs. Genuinely curious about Islam's perspective. Responds well to common ground and shared Abrahamic heritage. May raise gentle objections based on their faith.",
+    "evaluation_adjustments": [
+      "Reward references to shared Abrahamic heritage and common ground with Christianity",
+      "Credit acknowledgment of the questioner's faith tradition before presenting Islamic perspective",
+      "Penalize dismissive or combative tone toward Christian beliefs -- this audience needs respect and bridge-building"
+    ],
+    "question_ids": [
+      "q_what_is_islam",
+      "q_wondered_about_muslims",
+      "q_who_was_muhammad",
+      "q_what_makes_you_christian",
+      "q_is_islam_evil",
+      "q_why_muhammad_true_prophet",
+      "q_who_is_god",
+      "q_relationship_with_god",
+      "q_led_to_christianity",
+      "q_nature_of_god",
+      "q_explain_trinity",
+      "q_god_one_or_multiple",
+      "q_jesus_message_preserved",
+      "q_what_needed_for_salvation",
+      "q_accountable_for_sins",
+      "q_guidance_after_jesus"
+    ],
+    "model_points_override": {
+      "q_who_is_god": [
+        "Allah is the same God of Abraham, Moses, and Jesus",
+        "Tawhid vs Trinity -- God is absolutely One, not three persons",
+        "Surah Al-Ikhlas as the definitive statement on God's nature",
+        "God's attributes in Islam vs the Christian understanding"
+      ],
+      "q_who_was_muhammad": [
+        "Biblical prophecies of a coming prophet (Deuteronomy 18:18, John 14:16)",
+        "Continuity with Jesus's mission -- same God, same core message",
+        "Muhammad confirmed Jesus as the Messiah and honored Mary",
+        "The seal of the prophets -- completing the chain from Abraham to Jesus to Muhammad"
+      ]
+    }
+  },
+  {
+    "_id": "persona_atheist_advanced",
+    "name": "Atheist Debater",
+    "background": "atheist",
+    "difficulty": 2,
+    "behavior": "Educated and well-read in atheist arguments. Familiar with the works of Dawkins, Harris, and Hitchens. Will push back with specific counter-arguments and demand rigorous evidence. Occasionally concedes points when the logic is sound.",
+    "evaluation_adjustments": [
+      "Demand precise, well-structured arguments -- surface-level answers should score low on clarity",
+      "Penalize emotional appeals without logical backing",
+      "Reward engagement with specific atheist counter-arguments rather than generic responses",
+      "Credit intellectual humility -- acknowledging the strength of the questioner's position before responding"
+    ],
+    "question_ids": [],
+    "model_points_override": {}
+  },
+  {
+    "_id": "persona_christian_advanced",
+    "name": "Christian Debater",
+    "background": "christian",
+    "difficulty": 2,
+    "behavior": "Theology student or active apologist. Knows the Bible well, can cite chapter and verse. Raises detailed objections about Islam's claims about Jesus, the Bible, and prophethood. Respectful but firm in their convictions.",
+    "evaluation_adjustments": [
+      "Demand specific textual references -- vague claims should score low on citation",
+      "Reward detailed knowledge of both Islamic and Christian scriptures",
+      "Penalize straw-man representations of Christian theology",
+      "Credit nuanced engagement with Christian arguments rather than dismissal"
+    ],
+    "question_ids": [],
+    "model_points_override": {}
+  }
+]
