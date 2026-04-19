@@ -1,0 +1,418 @@
+[
+  {
+    "_id": "q_does_god_exist",
+    "text": "Does God exist?",
+    "topic": "existence_of_god",
+    "tags": ["theology", "basics", "tabling-common"],
+    "topic_keywords": ["existence of God", "fitrah", "creation", "design"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Fitrah - innate disposition toward recognizing God",
+      "Argument from design - complexity of creation points to a Creator",
+      "Quran's challenge to produce something similar (Surah At-Tur 52:35-36)"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_what_is_islam",
+    "text": "What do you know about Islam?",
+    "topic": "misconceptions",
+    "tags": ["basics", "introduction", "tabling-common"],
+    "topic_keywords": ["Islam", "submission", "peace", "monotheism", "five pillars"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Islam means submission to God and comes from the root word for peace",
+      "Core belief: one God (tawhid), prophets, books, angels, Day of Judgment",
+      "Five pillars: shahada, prayer, fasting, charity, pilgrimage"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_wondered_about_muslims",
+    "text": "What's one thing you've always wondered about Muslims?",
+    "topic": "misconceptions",
+    "tags": ["icebreaker", "tabling-common"],
+    "topic_keywords": ["Muslims", "misconceptions", "stereotypes", "culture vs religion"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Distinguish between cultural practices and Islamic teachings",
+      "Muslims are diverse - 1.8 billion people across every culture",
+      "Common ground: shared values of family, justice, compassion"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_suffering_disprove_god",
+    "text": "Does suffering disprove God?",
+    "topic": "problem_of_evil",
+    "tags": ["theology", "philosophy", "tabling-common"],
+    "topic_keywords": ["suffering", "evil", "problem of evil", "test", "wisdom of God"],
+    "kalimat_fallback": "The Quran addresses suffering as a test and a means of spiritual growth (Surah Al-Baqarah 2:155-157). God's wisdom encompasses what humans cannot fully understand.",
+    "model_points": [
+      "Life is a test - suffering is part of the trial (Surah Al-Ankabut 29:2)",
+      "God's wisdom is beyond human comprehension",
+      "Suffering can lead to growth, empathy, and turning to God",
+      "Free will necessitates the possibility of harm"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_biggest_question_about_god",
+    "text": "Write your biggest question about God",
+    "topic": "existence_of_god",
+    "tags": ["open-ended", "icebreaker", "tabling-common"],
+    "topic_keywords": ["God", "questions", "doubt", "seeking"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Acknowledge the questioner's sincerity in asking",
+      "Islam encourages seeking knowledge and asking questions",
+      "The Quran addresses God's nature and attributes directly"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_god_fact_or_fiction",
+    "text": "God: Fact or Fiction?",
+    "topic": "existence_of_god",
+    "tags": ["theology", "provocative", "tabling-common"],
+    "topic_keywords": ["God", "existence", "proof", "evidence", "reason"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Cosmological argument - everything that begins has a cause",
+      "Fine-tuning of the universe points to intentional design",
+      "Fitrah - innate human inclination toward belief",
+      "The Quran as evidence - linguistic miracle, preserved text"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_is_there_afterlife",
+    "text": "Is there an afterlife?",
+    "topic": "purpose_and_afterlife",
+    "tags": ["theology", "eschatology", "tabling-common"],
+    "topic_keywords": ["afterlife", "death", "judgment", "paradise", "hell", "akhirah"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "The afterlife (akhirah) is a core Islamic belief",
+      "Day of Judgment - every person accountable for their deeds",
+      "Justice requires an afterlife - not all wrongs are righted in this world",
+      "The Quran describes paradise and hell in vivid detail"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_whats_my_purpose",
+    "text": "What's my purpose?",
+    "topic": "purpose_and_afterlife",
+    "tags": ["existential", "basics", "tabling-common"],
+    "topic_keywords": ["purpose", "meaning of life", "worship", "khalifah"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Created to worship God (Surah Adh-Dhariyat 51:56)",
+      "Khalifah - stewards/representatives of God on earth",
+      "Purpose includes seeking knowledge, doing good, building community",
+      "Life is a test to see who is best in deeds (Surah Al-Mulk 67:2)"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_who_was_muhammad",
+    "text": "Who was Muhammad?",
+    "topic": "prophethood",
+    "tags": ["prophet", "history", "basics", "tabling-common"],
+    "topic_keywords": ["Muhammad", "prophet", "messenger", "seal of prophets", "seerah"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Last prophet and messenger of God, seal of the prophets",
+      "Received the Quran over 23 years through angel Jibreel",
+      "Known for trustworthiness (Al-Amin) even before prophethood",
+      "His message was consistent with all previous prophets: worship one God"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_religion_and_science",
+    "text": "Can Religion and Science coexist?",
+    "topic": "science_and_islam",
+    "tags": ["science", "philosophy", "tabling-common"],
+    "topic_keywords": ["science", "religion", "Quran", "golden age", "compatibility"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Islam encourages observation and reflection on creation",
+      "The Islamic Golden Age produced major scientific advances",
+      "The Quran contains verses that align with scientific discoveries",
+      "Science answers 'how', religion answers 'why' - complementary, not contradictory"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_life_purpose_if_ends",
+    "text": "If life has an end...what's its purpose?",
+    "topic": "purpose_and_afterlife",
+    "tags": ["existential", "philosophy", "tabling-common"],
+    "topic_keywords": ["purpose", "death", "meaning", "afterlife", "temporary life"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Death gives life meaning - finite time to prove ourselves",
+      "This life is preparation for the eternal afterlife",
+      "The Quran describes this life as a test (Surah Al-Mulk 67:2)",
+      "Without accountability, life would lack moral significance"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_what_makes_you_christian",
+    "text": "What makes you Christian?",
+    "topic": "comparative_religion",
+    "tags": ["christianity", "dialogue", "tabling-common"],
+    "topic_keywords": ["Christianity", "Jesus", "faith", "salvation", "Bible"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Listen first - understand their personal connection to Christianity",
+      "Find common ground: reverence for Jesus, belief in God, moral values",
+      "Islam honors Jesus (Isa) as a prophet and the Messiah",
+      "Gently explore: what specifically about Christianity resonates with them"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_what_makes_you_atheist",
+    "text": "What makes you Atheist?",
+    "topic": "existence_of_god",
+    "tags": ["atheism", "dialogue", "tabling-common"],
+    "topic_keywords": ["atheism", "disbelief", "evidence", "reason", "skepticism"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Listen first - understand their reasons for disbelief",
+      "Common reasons: problem of evil, lack of evidence, bad experiences with religion",
+      "Address their specific concerns rather than giving a generic response",
+      "Islam encourages rational inquiry and evidence-based belief"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_ask_me_anything",
+    "text": "I'm Muslim: Ask me Anything",
+    "topic": "misconceptions",
+    "tags": ["open-ended", "icebreaker", "tabling-common"],
+    "topic_keywords": ["Islam", "Muslim", "questions", "dialogue", "openness"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Be prepared for any question - stay calm and honest",
+      "It's okay to say 'I don't know, let me find out'",
+      "Represent Islam through character as much as through words",
+      "Redirect to core message: tawhid, purpose, accountability"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_is_islam_evil",
+    "text": "Is Islam evil?",
+    "topic": "misconceptions",
+    "tags": ["misconceptions", "media", "tabling-common"],
+    "topic_keywords": ["Islam", "evil", "terrorism", "violence", "peace"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Distinguish between Islam's teachings and actions of individuals",
+      "Islam means peace and submission to God",
+      "The Quran condemns killing of innocents (Surah Al-Ma'idah 5:32)",
+      "Address specific concerns rather than being defensive"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_believe_in_creator",
+    "text": "Do you believe in a creator?",
+    "topic": "existence_of_god",
+    "tags": ["theology", "basics", "tabling-common"],
+    "topic_keywords": ["creator", "God", "design", "origin", "universe"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Yes - the universe's existence, design, and fine-tuning point to a Creator",
+      "The Quran invites reflection on creation as evidence",
+      "Everything that begins to exist has a cause - the universe began",
+      "Consciousness, morality, and beauty suggest purpose, not accident"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_why_muhammad_true_prophet",
+    "text": "Ask Why I believe Muhammad Was a True Prophet",
+    "topic": "prophethood",
+    "tags": ["prophet", "evidence", "tabling-common"],
+    "topic_keywords": ["Muhammad", "prophet", "evidence", "miracles", "Quran"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "The Quran itself - linguistic miracle, preserved perfectly for 1400+ years",
+      "Muhammad's character: trustworthy even to his enemies",
+      "Prophecies that came true",
+      "Consistency of his message with all previous prophets"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_who_is_god",
+    "text": "Who is God?",
+    "topic": "existence_of_god",
+    "tags": ["theology", "basics", "tabling-common"],
+    "topic_keywords": ["God", "Allah", "attributes", "tawhid", "monotheism"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "God (Allah) is the one Creator, Sustainer, and Lord of all",
+      "Surah Al-Ikhlas: God is One, eternal, neither begets nor is begotten",
+      "God has 99 names/attributes: The Merciful, The Just, The All-Knowing",
+      "Tawhid - pure monotheism without partners, children, or intermediaries"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_how_get_morality",
+    "text": "How do we get morality?",
+    "topic": "existence_of_god",
+    "tags": ["philosophy", "ethics", "tabling-common"],
+    "topic_keywords": ["morality", "ethics", "objective morality", "God", "fitrah"],
+    "kalimat_fallback": "The concept of fitrah (innate moral disposition) is central to Islamic ethics. The Quran establishes that God created humans with an innate sense of right and wrong.",
+    "model_points": [
+      "Objective morality requires a transcendent source - God",
+      "Fitrah: God created humans with innate moral awareness",
+      "Without God, morality is subjective - just personal preference",
+      "The Quran provides a moral framework grounded in divine wisdom"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_relationship_with_god",
+    "text": "What does your relationship with God look like?",
+    "topic": "comparative_religion",
+    "tags": ["christianity", "personal", "dialogue"],
+    "topic_keywords": ["relationship", "God", "prayer", "worship", "personal faith"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Listen first - understand their personal experience of God",
+      "In Islam, relationship with God is direct - no intermediary needed",
+      "Five daily prayers maintain constant connection",
+      "Du'a (supplication) - personal, intimate conversation with God anytime"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_led_to_christianity",
+    "text": "What led you personally to Christianity?",
+    "topic": "comparative_religion",
+    "tags": ["christianity", "personal", "dialogue"],
+    "topic_keywords": ["Christianity", "conversion", "faith journey", "personal testimony"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Listen with genuine interest - honor their journey",
+      "Find shared values: seeking truth, wanting closeness to God",
+      "Share your own journey to Islam if appropriate",
+      "Plant seeds by asking thoughtful follow-up questions"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_nature_of_god",
+    "text": "How do you personally understand the nature of God?",
+    "topic": "comparative_religion",
+    "tags": ["theology", "christianity", "dialogue"],
+    "topic_keywords": ["nature of God", "Trinity", "tawhid", "attributes of God"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Listen to their understanding before presenting Islam's view",
+      "Tawhid: God is absolutely One - not three-in-one",
+      "God's nature is unlike anything in creation (Surah Ash-Shura 42:11)",
+      "God is knowable through His names and attributes, not through incarnation"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_explain_trinity",
+    "text": "How do you explain the idea of the Trinity in a simple way?",
+    "topic": "comparative_religion",
+    "tags": ["christianity", "theology", "trinity"],
+    "topic_keywords": ["Trinity", "God", "Jesus", "Holy Spirit", "three in one"],
+    "kalimat_fallback": "The Quran directly addresses the Trinity in Surah An-Nisa 4:171 and Surah Al-Ma'idah 5:73, calling people to not say 'three' and affirming God is one.",
+    "model_points": [
+      "Understand the Trinity claim first: one God in three persons",
+      "The Quran directly addresses this (Surah An-Nisa 4:171, Surah Al-Ma'idah 5:73)",
+      "Islamic response: God is One, not divided into persons",
+      "Jesus himself worshipped God and never claimed to be God"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_god_one_or_multiple",
+    "text": "Do you think God is one being or multiple persons?",
+    "topic": "comparative_religion",
+    "tags": ["theology", "christianity", "tawhid"],
+    "topic_keywords": ["God", "one", "Trinity", "tawhid", "monotheism"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "God is absolutely One (Surah Al-Ikhlas 112:1-4)",
+      "Tawhid is the foundation of Islam - pure, uncompromised monotheism",
+      "The concept of 'persons' within God contradicts God's absolute oneness",
+      "All prophets, including Jesus, taught that God is One"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_jesus_message_preserved",
+    "text": "Do you think the original message of Jesus Christ has been perfectly preserved?",
+    "topic": "comparative_religion",
+    "tags": ["christianity", "bible", "preservation"],
+    "topic_keywords": ["Jesus", "Bible", "preservation", "corruption", "manuscripts"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Muslims believe Jesus was given the Injeel (Gospel) from God",
+      "The current Bible has been through translations, edits, and council decisions",
+      "Manuscript evidence shows variations across early texts",
+      "The Quran claims to be the final, perfectly preserved revelation"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_what_needed_for_salvation",
+    "text": "What do you think someone needs to do to be saved?",
+    "topic": "comparative_religion",
+    "tags": ["christianity", "salvation", "theology"],
+    "topic_keywords": ["salvation", "saved", "faith", "works", "grace", "accountability"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "In Islam: sincere belief in one God + righteous deeds + repentance",
+      "No one bears the sin of another (Surah Al-An'am 6:164)",
+      "God's mercy is vast but requires sincere turning to Him",
+      "Contrast with 'faith alone' - Islam balances belief and action"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_accountable_for_sins",
+    "text": "Do you believe people are accountable for their own sins, or can they be forgiven through someone else's sacrifice?",
+    "topic": "comparative_religion",
+    "tags": ["christianity", "atonement", "theology"],
+    "topic_keywords": ["sin", "accountability", "sacrifice", "atonement", "original sin"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Each soul is accountable for its own deeds (Surah Al-An'am 6:164)",
+      "No concept of original sin in Islam - children are born pure (fitrah)",
+      "Forgiveness comes directly from God through sincere repentance",
+      "No intermediary or blood sacrifice needed for salvation"
+    ],
+    "source": "common tabling question"
+  },
+  {
+    "_id": "q_guidance_after_jesus",
+    "text": "Do you believe God sent guidance after Jesus Christ?",
+    "topic": "prophethood",
+    "tags": ["christianity", "prophethood", "quran"],
+    "topic_keywords": ["guidance", "Jesus", "Muhammad", "Quran", "final revelation"],
+    "kalimat_fallback": null,
+    "model_points": [
+      "Yes - Muhammad is the final prophet, sent 600 years after Jesus",
+      "Jesus himself foretold a coming messenger (Comforter/Paraclete)",
+      "The Quran confirms and completes the message of previous scriptures",
+      "God's guidance for humanity was not meant to end with one people or era"
+    ],
+    "source": "common tabling question"
+  }
+]

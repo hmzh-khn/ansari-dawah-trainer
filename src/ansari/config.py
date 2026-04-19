@@ -199,6 +199,9 @@ class Settings(BaseSettings):
     # Application settings
     MAINTENANCE_MODE: bool = Field(default=False)
 
+    # Dawah Trainer — Conversation Mode
+    TRAINING_MAX_TURNS: int = Field(default=5)
+
     # iOS app build versions
     IOS_MINIMUM_BUILD_VERSION: int = Field(default=1)
     IOS_LATEST_BUILD_VERSION: int = Field(default=1)
